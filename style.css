@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    padding-top: 50px;
+  }
+
+  .qr-container {
+    background: white;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  }
+
+  .qr-container h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .qr-container a img {
+    width: 200px;
+    height: auto;
+    transition: transform 0.3s ease;
+  }
+
+  .qr-container a:hover img {
+    transform: scale(1.1);
+  }
+
+  .info {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+  }
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .cv-container {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+  }
+  
+  header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 32px;
+  }
+  
+  header p {
+    margin: 5px 0;
+    color: #666;
+  }
+  
+  a {
+    color: #0077cc;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  section {
+    margin-bottom: 30px;
+  }
+  
+  h2 {
+    color: #0077cc;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+  }
+  
+  .job {
+    margin-bottom: 20px;
+  }
+  
+  .job h3 {
+    margin: 0;
+  }
+  
+  .job .date {
+    font-style: italic;
+    color: #999;
+    font-size: 14px;
+  }
+  
+  ul {
+    padding-left: 20px;
+  }
+  
+  .skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    list-style-type: disc;
+  }
+  
+  footer {
+    text-align: center;
+    font-size: 14px;
+    color: #999;
+    margin-top: 40px;
+  }
